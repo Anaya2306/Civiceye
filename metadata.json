@@ -1,0 +1,8 @@
+{
+  "name": "CivicEye",
+  "description": "CivicEye's Structural Risk-Assessment Engine to analyze and convert raw field inspection notes into clean structured intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
